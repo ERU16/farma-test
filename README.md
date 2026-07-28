@@ -68,9 +68,3 @@ Tidak perlu setup database — semua data diambil langsung dari REST API Farmagi
 - **Empty state**: tabel list menampilkan pesan "Tidak ada data request untuk filter yang dipilih." jika data kosong.
 - **Error state**: jika API gagal diakses (timeout, 4xx, 5xx), halaman tetap menampilkan alert error berisi pesan dari API (atau pesan koneksi) — tidak crash / fatal error.
 - **Flash message**: pesan sukses/gagal dari Add/Update ditampilkan sebagai Bootstrap alert setelah redirect ke halaman List.
-
-## Catatan / Fitur yang Belum Selesai
-
-- **Rich text editor** untuk field Content masih menggunakan `<textarea>` biasa (sesuai catatan di instruksi test bahwa ini diperbolehkan). Nilai plus menggunakan library editor (misal Quill/TinyMCE) belum diimplementasikan pada versi ini — bisa ditambahkan berikutnya jika diperlukan.
-- Tidak ada fitur delete request karena tidak diminta di instruksi test (tidak ada Request Delete API yang didokumentasikan).
-- `hospital_id` pada Add/Update di-hardcode `1` sesuai ketentuan data testing di dokumentasi API.
