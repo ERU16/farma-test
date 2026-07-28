@@ -4,7 +4,7 @@ Aplikasi CRUD Request Feature untuk Internship Test Farmagitechs, dibangun mengg
 
 ## Framework / Library yang Digunakan
 
-- **PHP 8.x** (native, tanpa framework) — server-side logic & routing sederhana berbasis file.
+- **PHP 8.3.8 (native, tanpa framework) — server-side logic & routing sederhana berbasis file.
 - **cURL (ext-curl)** — untuk komunikasi ke REST API Farmagitechs.
 - **Bootstrap 5.3** (via CDN) — styling UI, form, table, alert, badge.
 - **PHP Session** — menyimpan `access_token` hasil login (server-side, tidak disimpan di localStorage/cookie klien).
